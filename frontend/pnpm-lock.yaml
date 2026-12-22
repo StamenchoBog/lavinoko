@@ -12,8 +12,8 @@ importers:
   .:
     dependencies:
       maplibre-gl:
-        specifier: 6.21.0
-        version: 6.21.0
+        specifier: 6.22.0
+        version: 6.22.0
       pmtiles:
         specifier: 4.5.0
         version: 4.5.0
@@ -187,15 +187,15 @@ packages:
   '@maplibre/geojson-vt@7.0.1':
     resolution: {integrity: sha512-xq3+TiG4hZtx9lHjq/oZginEBtJLJTJqRVmEIhPDSznlkl231z/p4foorEqASpD233EHO9+GVnnu6GNA4Pl+YQ==}
 
-  '@maplibre/maplibre-gl-style-spec@27.1.0':
-    resolution: {integrity: sha512-8EkIhwOdhjhX6HdugboL0JEGQejqln7Xuve7X2sFFU35IUaCgucHRuuO0+0yWSzYEmEa/z4knkpwOYZdrF/wFA==}
+  '@maplibre/maplibre-gl-style-spec@27.4.0':
+    resolution: {integrity: sha512-PrGIutrIVyJBi8wyVM+qBtJrqHDx73HRYV0gJvX1ZcDBXqC2SQtel9KRAOVEy4HcpuUmOP+kcnx0yGKiSmzfQg==}
     hasBin: true
 
   '@maplibre/mlt@1.4.0':
     resolution: {integrity: sha512-kDjapA8mGAkSAAZr+ZF875w38PdJg7xS79oEADD7S/QdXELmd4hNHgZR/o5WRkWLBgWjKHJdHj/yRyYmU9Inbg==}
 
-  '@maplibre/vt-pbf@4.3.3':
-    resolution: {integrity: sha512-dEe5XUd64RQbxNxy2OzIkJnwNDWjVmSXjCd0A7zLirm7QJ/WWbmtDFIkfsiM4yt1cplqzG6oSivRYeWx1SM1yg==}
+  '@maplibre/vt-pbf@4.3.5':
+    resolution: {integrity: sha512-2loiHy9DHRxNihvx59J1S8xl2xf75DztBQjkrWeBiO7sv7yP0i8CrPH9zN/x594APWnQMxWe7dnmJaG8MeeXvA==}
 
   '@oxc-project/types@0.161.0':
     resolution: {integrity: sha512-9vJdwWhmlmA/bqykS4fdREI7aDvCjoYucXAB8ARsIZWFLx/1NeNXhTPgQab6ZuDp99exJXBlY1mY/oJf7rXYqg==}
@@ -803,8 +803,8 @@ packages:
   magic-string@1.4.5:
     resolution: {integrity: sha512-oLLC2+YvQUfAa+vxoufE/yc1icb87M9iXIRqAoR/2EhE/8cb3SF/+Gi0c2By1B+5Vz2e2vQtUvHiu1+63Znh+w==}
 
-  maplibre-gl@6.21.0:
-    resolution: {integrity: sha512-mjMFzw99R1kvuWo3xj6XKcFFbVpwTPhO7g2TeyJyT5DdM1E6zKIC/uWG17WpXO6dnRFZ/3un9k44+KtDNjD2Hw==}
+  maplibre-gl@6.22.0:
+    resolution: {integrity: sha512-lJvy2ribYNUFdCkhbQd2O4vxIFXMidCwvmGb9t8YVoghX9OEjjr4aerE55heC0QbjkQ7Ajby2U7zjBj4jcxCNg==}
     engines: {node: '>=16.14.0', npm: '>=8.1.0'}
 
   minimatch@11.0.2:
@@ -1260,7 +1260,7 @@ snapshots:
     dependencies:
       kdbush: 4.1.0
 
-  '@maplibre/maplibre-gl-style-spec@27.1.0':
+  '@maplibre/maplibre-gl-style-spec@27.4.0':
     dependencies:
       '@mapbox/jsonlint-lines-primitives': 2.0.3
       '@mapbox/unitbezier': 1.0.0
@@ -1273,7 +1273,7 @@ snapshots:
     dependencies:
       '@mapbox/point-geometry': 1.1.0
 
-  '@maplibre/vt-pbf@4.3.3':
+  '@maplibre/vt-pbf@4.3.5':
     dependencies:
       '@mapbox/point-geometry': 1.1.0
       '@types/geojson': 7946.0.16
@@ -1808,16 +1808,16 @@ snapshots:
     dependencies:
       '@jridgewell/sourcemap-codec': 1.6.0
 
-  maplibre-gl@6.21.0:
+  maplibre-gl@6.22.0:
     dependencies:
       '@mapbox/point-geometry': 1.1.0
       '@mapbox/tiny-sdf': 2.3.0
       '@mapbox/unitbezier': 1.0.0
       '@mapbox/vector-tile': 3.0.0
       '@maplibre/geojson-vt': 7.0.1
-      '@maplibre/maplibre-gl-style-spec': 27.1.0
+      '@maplibre/maplibre-gl-style-spec': 27.4.0
       '@maplibre/mlt': 1.4.0
-      '@maplibre/vt-pbf': 4.3.3
+      '@maplibre/vt-pbf': 4.3.5
       '@types/geojson': 7946.0.16
       bidi-js: 1.1.0
       earcut: 3.2.4
